@@ -1,4 +1,4 @@
-class Character {
+export default class Character {
     constructor(name, location, charClass) {
         this.name = name;
         this.location = location;
