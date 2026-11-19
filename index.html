@@ -1,0 +1,22 @@
+<!DOCTYPE=html>
+<h1>Welcome to Thing Game!</h1>
+<button type="button" id="devEntry">dev entry</button>
+<button type="button" id="newGame">New Game placeholder</button>
+<button type="button" id="loadGame">Load Game placeholder</button>
+<script>
+    let devEntry = document.getElementById("devEntry");
+    let newGame = document.getElementById("newGame");
+    let loadGame = document.getElementById("loadGame");
+
+    devEntry.addEventListener("click", () => {
+        window.location.href = "gamePage.html";
+    });
+
+    newGame.addEventListener("click", () => {
+        alert("debug for newGame");
+    });
+
+    loadGame.addEventListener("click", () => {
+        alert("debug for savegame");
+    });
+</script>
