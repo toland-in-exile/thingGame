@@ -15,8 +15,15 @@ const rangedLvl = document.getElementById("rangedLevel");
 const magicLvl = document.getElementById("magicLevel");
 
 
-//variables
 
+//variables
+let playerChar = devChar; //to be changed later when load function is implemented
+attackLvl.innerHTML = playerChar.attack;
+defLvl.innerHTML = playerChar.defense;
+healthLvl.innerHTML = playerChar.health;
+strengthLvl.innerHTML = playerChar.strength;
+rangedLvl.innerHTML = playerChar.ranged;
+magicLvl.innerHTML = playerChar.magic;
 
 
 //functions
