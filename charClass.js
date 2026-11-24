@@ -31,4 +31,16 @@ class Character {
             this.#skills.magic += 4;
         }
     }
+
+    //getter for name
+
+    //getter for location
+
+    //getter for charClass
+
+    //getter for skills
+
+    //setter for location(boilerplater for now)
+
+    //setter for skills(logic for leveling up)
 }
