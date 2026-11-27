@@ -1,13 +1,13 @@
 class Character {
     #name;
     #location;
-    #charClass;
+    #charType;
     #skills;
 
-    constructor(name, location, charClass) {
+    constructor(name, location, charType) {
         this.#name = name;
         this.#location = location;
-        this.#charClass = charClass;
+        this.#charType = charType;
         this.#skills = {
             attack : 1,
             attackXp : 0,
@@ -23,24 +23,36 @@ class Character {
             magicXp : 0
         }
 
-        if (charClass == "melee") {
+        if (charType == "melee") {
             this.#skills.strength += 4;
-        } else if (charClass == "ranged") {
+        } else if (charType == "ranged") {
             this.#skills.ranged += 4;
         } else {
             this.#skills.magic += 4;
         }
     }
 
-    //getter for name
+    getName() {
+        return this.#name;
+    }
 
-    //getter for location
+    getLocation() {
+        return this.#location;
+    }
 
-    //getter for charClass
+    getCharType() {
+        return this.#charType;
+    }
 
-    //getter for skills
+    getSkills() {
+        return {...this.#skills};
+    }
 
-    //setter for location(boilerplater for now)
+    setLocation(location) {
+        console.log("Debug text, location input as: " + location);
+    }
 
-    //setter for skills(logic for leveling up)
+    setXp(skill, xP) {
+        if this.#skills
+    }
 }
