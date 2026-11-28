@@ -54,17 +54,19 @@ class Character {
         console.log("Debug text, location input as: " + location);
     }
 
-    setXp(skillXP, xP) {
-        //if skill < 99:
-            //if xP is more than levelUpMath - skillXP
-                //increment skill
-                //pushNotification yay level up
-            //then skillXP += xP
+    setXp(skill, xP) {
+        const skillExpKey = skill + "Xp";
+        if (this.#skills[skill] < 99) {
+            if (xP > (((this.#skills[skill] * 10) + ((this.#skills[skill] * 10) / .1)) - this.#skills[skillExpKey])) {
+                this.#skills[skill] += 1;
+                this.pushNotification(skill + " leveled up!");
+            }
+            this.#skills[skillExpKey] += xP;
+        }
     }
 
     pushNotification(toOutput) {
         this.#commChannel.textContent = toOutput;
-        setTimeout(5000);
-        this.#commChannel.textContent = "";
+        setTimeout(() => this.#commChannel.textContent = "", 5000);
     }
 }
