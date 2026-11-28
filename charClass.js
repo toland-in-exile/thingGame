@@ -3,11 +3,13 @@ class Character {
     #location;
     #charType;
     #skills;
+    #commChannel;
 
-    constructor(name, location, charType) {
+    constructor(name, location, charType, commChannel) {
         this.#name = name;
         this.#location = location;
         this.#charType = charType;
+        this.#commChannel = commChannel;
         this.#skills = {
             attack : 1,
             attackXp : 0,
@@ -52,7 +54,15 @@ class Character {
         console.log("Debug text, location input as: " + location);
     }
 
-    setXp(skill, xP) {
-        if this.#skills
+    setXp(skillXP, xP) {
+        //if skill < 99:
+            //if xP is more than levelUpMath - skillXP
+                //increment skill
+                //pushNotification yay level up
+            //then skillXP += xP
+    }
+
+    pushNotification(toOutput) {
+        //internal caller for class to announce shit
     }
 }
