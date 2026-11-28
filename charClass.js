@@ -63,6 +63,8 @@ class Character {
     }
 
     pushNotification(toOutput) {
-        //internal caller for class to announce shit
+        this.#commChannel.textContent = toOutput;
+        setTimeout(5000);
+        this.#commChannel.textContent = "";
     }
 }
