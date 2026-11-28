@@ -51,17 +51,16 @@ class Character {
     }
 
     setLocation(location) {
-        console.log("Debug text, location input as: " + location);
+        console.log("Debug text, location input as: " + location); // not yet implemented
     }
 
     setXp(skill, xP) {
         const skillExpKey = skill + "Xp";
-        if (this.#skills[skill] < 99) {
-            if (xP > (((this.#skills[skill] * 10) + ((this.#skills[skill] * 10) / .1)) - this.#skills[skillExpKey])) {
-                this.#skills[skill] += 1;
-                this.pushNotification(skill + " leveled up!");
-            }
-            this.#skills[skillExpKey] += xP;
+        this.#skills[skillExpKey] += xP;
+
+        while (this.#skills[skill] < 99 && this.#skills[skillExpKey] >= ((this.#skills[skill] * 10) + ((this.#skills[skill] * 10) / 0.1))) {
+            this.#skills[skill] += 1;
+            this.pushNotification(skill + " leveled up!");
         }
     }
 
